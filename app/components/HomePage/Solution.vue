@@ -210,7 +210,7 @@ const SOLUTIONS = [
         id: "transporter-binder",
         title: "Transporter Binder",
         description:
-            'Design <span class="text-[#b0e5fd]">PepT<sub>Sh</sub></span> plugs that bind to the <span class="text-[#b0e5fd]">PepT<sub>Sh</sub></span> transporters, reducing the uptake efficiency of <span class="text-[#b0e5fd]">Cys-Gly-3M3SH</span>.',
+            'Design <span class="text-[#b0e5fd]">PepT<sub>Sh</sub></span> binders that bind to the <span class="text-[#b0e5fd]">PepT<sub>Sh</sub></span> transporters, reducing the uptake efficiency of <span class="text-[#b0e5fd]">Cys-Gly-3M3SH</span>.',
         color: "#b0e5fd",
         image: "https://static.igem.wiki/teams/6133/wiki/homepage/plugoutlined1.avif",
         angle: 30,

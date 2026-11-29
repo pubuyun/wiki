@@ -8,6 +8,7 @@ const props = defineProps<{
     interviewee?: string;
     interviewers?: string;
 }>();
+const baseURL = useRuntimeConfig().app.baseURL;
 
 const stem = computed(() =>
     (props.src ?? "").replace(/^\/?(?:content\/)?/, "").replace(/\.md$/, ""),
@@ -31,7 +32,7 @@ const {
         }
         interviewMetadataPromise ??= $fetch<
             Record<string, ContentCollectionItem>
-        >(`${useRuntimeConfig().app.baseURL}api/interview-metadata.json`);
+        >(`${baseURL}api/interview-metadata.json`);
         return interviewMetadataPromise.then(
             (items) => items[stem.value] ?? null,
         );
@@ -45,13 +46,14 @@ let transcriptPromise: Promise<Record<string, ContentCollectionItem>> | null =
     null;
 
 async function loadTranscript() {
-    if (interview.value || transcriptStatus.value === "pending") return;
+    if (!stem.value || interview.value || transcriptStatus.value === "pending")
+        return;
     transcriptStatus.value = "pending";
     transcriptError.value = null;
     try {
         if (import.meta.env.WIKI_STATIC_CONTENT) {
             transcriptPromise ??= $fetch<Record<string, ContentCollectionItem>>(
-                `${useRuntimeConfig().app.baseURL}api/interview-scripts.json`,
+                `${baseURL}api/interview-scripts.json`,
             );
             interview.value = (await transcriptPromise)[stem.value] ?? null;
         } else {
@@ -59,8 +61,12 @@ async function loadTranscript() {
                 .where("stem", "=", stem.value)
                 .first();
         }
+        if (!interview.value?.body) {
+            throw new Error(`Interview transcript not found: ${stem.value}`);
+        }
         transcriptStatus.value = "success";
     } catch (loadError) {
+        transcriptPromise = null;
         transcriptError.value = loadError;
         transcriptStatus.value = "error";
     }
@@ -90,7 +96,7 @@ const metadata = computed(() => {
         "
         :aria-busy="status === 'pending'"
     >
-        <template v-if="interviewMetadata || $slots.default">
+        <template v-if="interviewMetadata || (!stem && $slots.default)">
             <header
                 class="grid gap-5 bg-secondary px-5 py-5 text-on-secondary sm:grid-cols-[minmax(0,1fr)_minmax(10rem,0.45fr)] sm:gap-8 sm:px-6 sm:py-6"
             >
@@ -167,7 +173,7 @@ const metadata = computed(() => {
                 </summary>
                 <div class="border-t-2 border-outline px-4 py-4 sm:px-6">
                     <div
-                        v-if="$slots.default"
+                        v-if="!stem && $slots.default"
                         class="interview-transcript min-w-0 break-words"
                     >
                         <slot />
@@ -175,9 +181,16 @@ const metadata = computed(() => {
                     <p v-else-if="transcriptStatus === 'pending'" role="status">
                         Loading interview…
                     </p>
-                    <p v-else-if="transcriptError" role="alert">
-                        Unable to load this interview.
-                    </p>
+                    <div v-else-if="transcriptError">
+                        <p role="alert">Unable to load this interview.</p>
+                        <button
+                            type="button"
+                            class="mt-2 cursor-pointer rounded px-3 py-2 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-outline"
+                            @click="loadTranscript"
+                        >
+                            Retry loading interview
+                        </button>
+                    </div>
                     <ContentRenderer
                         v-else-if="interview"
                         :value="interview"

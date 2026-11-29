@@ -7,10 +7,7 @@
             height="201"
             class="relative h-full w-full"
         />
-        <span
-            class="brand-decoration animate-float absolute inset-0"
-            aria-hidden="true"
-        >
+        <span class="brand-decoration absolute" aria-hidden="true">
             <span class="brand-eye brand-eye-left"></span>
             <span class="brand-eye brand-eye-right"></span>
         </span>
@@ -19,30 +16,26 @@
 
 <style scoped>
 @keyframes float {
-    0% {
-        transform: translate(0, 0);
-    }
     50% {
-        transform: translate(0.1em, -0.15em);
+        translate: 8% -14%;
     }
-    100% {
-        transform: translate(0, 0);
-    }
-}
-
-.animate-float {
-    animation: float 6s ease-in-out infinite;
 }
 
 .brand-decoration {
-    width: 58%;
-    height: 58%;
-    margin-top: 18%;
-    margin-left: 28%;
+    top: 10%;
+    right: 8%;
+    width: 34%;
+    aspect-ratio: 1;
     border-radius: 60% 40% 45% 55% / 55% 45% 55% 45%;
     transform: rotate(-18deg);
     background: currentColor;
     color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .brand-decoration {
+        animation: float 6s ease-in-out infinite;
+    }
 }
 
 .brand-eye {

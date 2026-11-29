@@ -1,11 +1,9 @@
 export async function queryInterviewPages(event, includeBody) {
-    return queryCollection(event, "content")
-        .where("path", "LIKE", "/human-practices/transcript/%")
+    const pages = await queryCollection(event, "content")
         .orWhere((query) =>
-            query.where("path", "LIKE", "/human-practices/transcript/%"),
-        )
-        .orWhere((query) =>
-            query.where("path", "LIKE", "/sustainability/interviews/%"),
+            query
+                .where("path", "LIKE", "/human-practices/transcript/%")
+                .where("path", "LIKE", "/sustainability/interviews/%"),
         )
         .select(
             "stem",
@@ -15,6 +13,12 @@ export async function queryInterviewPages(event, includeBody) {
             ...(includeBody ? ["body"] : []),
         )
         .all();
+    if (!pages.length) {
+        throw new Error(
+            "No interview pages found; refusing to publish an empty interview resource",
+        );
+    }
+    return pages;
 }
 
 export function interviewMap(pages) {

@@ -135,7 +135,10 @@ export default defineNuxtConfig({
     },
     nitro: {
         prerender: {
+            // Start from the homepage so server builds also emit the content payloads.
+            crawlLinks: true,
             routes: [
+                "/",
                 "/api/search-index.json",
                 "/api/interview-metadata.json",
                 "/api/interview-scripts.json",

@@ -31,6 +31,11 @@ export const siteNavGroups: SiteNavGroup[] = [
                 label: "Attribution",
                 icon: "mdi:form-outline",
             },
+            {
+                to: "/awards",
+                label: "Awards",
+                icon: "lucide:trophy",
+            },
         ],
     },
     {
