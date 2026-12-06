@@ -20,8 +20,8 @@ const WORLD_MAP_SCALE = 1;
 const regions = [
     {
         name: "Southern Asian",
-        value: 62.22,
-        display: "62.2%",
+        value: 30.71,
+        display: "30.7%",
         className: "world-stat-card--south-asia",
         origin: "48% 100%",
         fromX: "1vw",
@@ -29,8 +29,8 @@ const regions = [
     },
     {
         name: "Eastern Asian",
-        value: 21.54,
-        display: "21.5%",
+        value: 11.93,
+        display: "11.9%",
         className: "world-stat-card--east-asia",
         origin: "0% 92%",
         fromX: "-10vw",
@@ -38,8 +38,8 @@ const regions = [
     },
     {
         name: "European",
-        value: 97.48,
-        display: "97.5%",
+        value: 81.47,
+        display: "81.5%",
         className: "world-stat-card--europe",
         origin: "82% 70%",
         fromX: "11vw",
@@ -47,8 +47,8 @@ const regions = [
     },
     {
         name: "African",
-        value: 99.99,
-        display: "100.0%",
+        value: 97.62,
+        display: "97.6%",
         className: "world-stat-card--africa",
         origin: "50% 50%",
         fromX: "0vw",
@@ -56,8 +56,8 @@ const regions = [
     },
     {
         name: "Oceanian",
-        value: 96.05,
-        display: "96.1%",
+        value: 80.26,
+        display: "80.3%",
         className: "world-stat-card--oceania",
         origin: "0% 50%",
         fromX: "-10vw",
@@ -65,8 +65,8 @@ const regions = [
     },
     {
         name: "American",
-        value: 92.42,
-        display: "92.4%",
+        value: 77.56,
+        display: "77.6%",
         className: "world-stat-card--america",
         origin: "100% 50%",
         fromX: "10vw",
