@@ -102,50 +102,108 @@ function moveMedal(event: PointerEvent) {
                 aria-labelledby="team-note-title"
             >
                 <h2 id="team-note-title" class="note-title">
-                    A note from the team
+                    Concluding Remarks
                 </h2>
-                <!-- Replace this paragraph and its reference when the team note is ready. -->
-                <p class="note-body">
-                    This space is reserved for a reflection from the team after
-                    the iGEM 2026 ceremony. We want to remember the
-                    conversations that changed how we worked, the people who
-                    took time to ask careful questions, and the teammates who
-                    returned to a problem long after the first answer seemed
-                    good enough. There were moments when a small observation
-                    sent us back to our notes and others when explaining an idea
-                    to someone new helped us understand it ourselves. We will
-                    use this space to thank the people who made those moments
-                    possible and to share what we hope to carry into our next
-                    project. For now, these are the memories we are gathering
-                    together.<Reference
-                        id="awards-cite-1"
-                        destination="#awards-ref-1"
-                        label="[1]"
-                        class="note-citation"
-                    />
-                </p>
-            </section>
+                <div class="note-copy">
+                    <div class="note-body">
+                        <p>
+                            As the final applause faded at the iGEM Grand
+                            Jamboree, we felt a mixture of relief, pride, and
+                            gratitude. The closing ceremony marked the
+                            culmination of months of preparation, collaboration,
+                            and perseverance. It was a moment of shared
+                            reflection on the many small decisions that had
+                            shaped the project, and on the patience it had taken
+                            to see them through. After weeks of checking the
+                            wiki, reviewing the slides, and asking who was still
+                            awake, we were finally able to take in the occasion
+                            without thinking about what needed to happen next.
+                        </p>
+                        <p>
+                            Reaching the Jamboree required more patience than we
+                            had anticipated. Throughout the season, we repeated
+                            experiments, revised plans, and reconsidered
+                            explanations that had seemed clear until we shared
+                            them with someone outside the team. Progress was
+                            sometimes difficult to see, particularly on evenings
+                            when we spent more time deciding what to do than
+                            doing it. These experiences underscored the
+                            importance of patience and mutual support. We came
+                            to appreciate how much of our progress depended on
+                            teammates who were willing to stay and work through
+                            a problem together. We wanted each section of the
+                            wiki to make sense on its own, wherever a reader
+                            happened to begin.
+                        </p>
+                        <p>
+                            We are sincerely grateful to iGEM for giving us the
+                            opportunity to present our project. Sharing our work
+                            with people who were encountering it for the first
+                            time gave us a fresh perspective on decisions we had
+                            come to take for granted. It also gave us the
+                            opportunity to hear our teammates explain their
+                            contributions in their own words. Together, these
+                            conversations gave us a fuller appreciation of the
+                            thought and care behind each part of the project,
+                            including the work we had previously encountered
+                            only in a shared document.
+                        </p>
+                        <p>
+                            That evening, we raised a glass to the finale. After
+                            a season of carefully defining the scope of our
+                            conclusions, we agreed that this one could stand on
+                            its own. Dinner gave us an opportunity to reflect on
+                            what we had accomplished together and to enjoy a
+                            project discussion that could run considerably
+                            longer than the presentation.
+                        </p>
+                        <p>
+                            Some of our clearest answers to questions from the
+                            judging session came to us several hours after they
+                            could have been of any use. We had hoped the rubric
+                            would give everyone a common language. It certainly
+                            gave everyone the same words. Throughout the season,
+                            we had tried to make the reasoning behind our
+                            conclusions easy for someone else to follow. By the
+                            end, we found ourselves wishing the habit were a
+                            little more contagious.
+                        </p>
+                        <p class="note-credit">
+                            <em>For Your Consideration</em>
+                            <Reference
+                                id="awards-cite-1"
+                                destination="#awards-ref-1"
+                                label="1"
+                                class="note-citation"
+                                role="doc-noteref"
+                            />
+                        </p>
+                    </div>
 
-            <section
-                class="awards-references"
-                aria-labelledby="awards-references-title"
-            >
-                <h2 id="awards-references-title">References</h2>
-                <ol role="list">
-                    <li id="awards-ref-1" tabindex="-1">
-                        <span aria-hidden="true">[1]</span>
-                        <NuxtLink to="https://example.com/" external>
-                            Placeholder link
-                        </NuxtLink>
-                        <NuxtLink
-                            to="#awards-cite-1"
-                            class="citation-return"
-                            aria-label="Back to citation 1"
-                        >
-                            &#8617;
-                        </NuxtLink>
-                    </li>
-                </ol>
+                    <section
+                        class="note-footnotes"
+                        aria-labelledby="awards-footnotes-title"
+                    >
+                        <h3 id="awards-footnotes-title">Footnotes</h3>
+                        <ol>
+                            <li id="awards-ref-1" tabindex="-1">
+                                <NuxtLink
+                                    to="https://gptzero.me/share/s/0527375a-fb7f-478a-bb7d-26f8a2f54e61"
+                                    external
+                                >
+                                    Written entirely by GPT-6.2 Astra.
+                                </NuxtLink>
+                                <NuxtLink
+                                    to="#awards-cite-1"
+                                    class="citation-return"
+                                    aria-label="Back to footnote 1 in the attribution"
+                                >
+                                    &#8617;
+                                </NuxtLink>
+                            </li>
+                        </ol>
+                    </section>
+                </div>
             </section>
         </div>
     </article>
