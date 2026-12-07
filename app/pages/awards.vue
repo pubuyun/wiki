@@ -11,12 +11,19 @@ interface Award {
     name: string;
     emblem: string;
     image?: string;
+    gold?: boolean;
 }
 
 const awards: Award[] = [
     { name: "Best Model Nomination", emblem: "carbon:model-alt" },
-    { name: "Best Inclusivity", emblem: "griddy-icons:hands-support" },
+    {
+        name: "Best Inclusivity",
+        emblem: "griddy-icons:hands-support",
+        gold: true,
+    },
     { name: "Best iHP nomination", emblem: "mingcute:comment-line" },
+    { name: "Best Village Project Nomination", emblem: "lucide:map-pin" },
+    { name: "Gold Medal", emblem: "lucide:trophy", gold: true },
 ];
 
 const teamNote = useTemplateRef<HTMLElement>("teamNote");
@@ -48,8 +55,8 @@ function moveMedal(event: PointerEvent) {
     const x = ((event.clientX - left) / width) * 2 - 1;
     const y = ((event.clientY - top) / height) * 2 - 1;
 
-    medal.style.setProperty("--tilt-x", `${-y * 3}deg`);
-    medal.style.setProperty("--tilt-y", `${x * 3}deg`);
+    medal.style.setProperty("--tilt-x", `${-y * 7}deg`);
+    medal.style.setProperty("--tilt-y", `${x * 7}deg`);
     medal.style.setProperty("--shine-x", `${x * 25}%`);
     medal.style.setProperty("--shine-y", `${y * 25}%`);
 }
@@ -66,12 +73,19 @@ function moveMedal(event: PointerEvent) {
             <div class="showcase">
                 <div class="showcase-light" aria-hidden="true"></div>
                 <ul class="medal-list" role="list">
-                    <li v-for="award in awards" :key="award.name" class="award">
+                    <li
+                        v-for="(award, index) in awards"
+                        :key="award.name"
+                        class="award"
+                        :class="{ 'award--gold': award.gold }"
+                        :style="{ '--medal-delay': `${440 + index * 110}ms` }"
+                    >
                         <div
                             class="medal"
                             aria-hidden="true"
                             @pointermove="moveMedal"
                         >
+                            <div class="medal-ribbon"></div>
                             <div class="medal-mount"></div>
                             <div class="medal-entry">
                                 <div class="medal-rim">

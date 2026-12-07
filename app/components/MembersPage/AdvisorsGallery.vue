@@ -34,7 +34,9 @@ const photoUrl = (path: string) =>
                         <h2 :id="`advisor-${advisor.id}`">
                             {{ advisor.name }}
                         </h2>
-                        <p class="advisor-role">Advisor</p>
+                        <p class="advisor-role">
+                            {{ advisor.role ?? "Advisor" }}
+                        </p>
                     </div>
                     <p class="advisor-introduction">
                         {{ advisor.introduction }}
