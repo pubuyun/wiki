@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import models from "~/data/inlcusivity/models.json";
+import { loadModelViewer } from "~/utils/model-viewer.client";
 
 const model = models.find((model) => model.id === "plant_cell")!;
 const modelRoute = `/inclusivity/viewmodel/${model.id}/description-en`;
 const characterUrl =
     "https://static.igem.wiki/teams/6133/wiki/homepage/magicwond.avif";
-const decoderUrl =
-    "https://cdn.jsdelivr.net/npm/meshoptimizer@0.18.1/meshopt_decoder.js";
+const appBaseURL = useRuntimeConfig().app.baseURL;
 const isViewerReady = ref(false);
 const isModelLoaded = ref(false);
 const modelError = ref("");
@@ -76,15 +76,8 @@ async function handleModelLoad(event: Event) {
 }
 
 onMounted(async () => {
-    const modelViewerGlobal = self as typeof self & {
-        ModelViewerElement?: { meshoptDecoderLocation?: string };
-    };
-    modelViewerGlobal.ModelViewerElement ??= {};
-    modelViewerGlobal.ModelViewerElement.meshoptDecoderLocation = decoderUrl;
-
     try {
-        const { ModelViewerElement } = await import("@google/model-viewer");
-        ModelViewerElement.meshoptDecoderLocation = decoderUrl;
+        await loadModelViewer(appBaseURL);
         isViewerReady.value = true;
     } catch (error) {
         modelError.value =
@@ -112,7 +105,7 @@ onMounted(async () => {
                         camera-orbit="-18deg 64deg auto"
                         field-of-view="28deg"
                         touch-action="pan-y"
-                        environment-image="https://modelviewer.dev/shared-assets/environments/spruit_sunrise_1k_HDR.jpg"
+                        environment-image="neutral"
                         tone-mapping="neutral"
                         shadow-intensity="1"
                         exposure="0.85"

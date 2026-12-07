@@ -30,15 +30,11 @@ Open `http://127.0.0.1:3000`; the backend API runs at `http://127.0.0.1:3000/api
 
 ::content-components-lightbox-image
 ---
-
 src:
-
-- https://static.igem.wiki/teams/6133/wiki/drylab/software/software-installation-fig1.avif
-  alt: ""
-  caption: "Fig. 1 | FoundryUI header showing the API endpoint and green connection-status dot, session and workflow controls, Presets list, and Run button."
-
+  - https://static.igem.wiki/teams/6133/wiki/drylab/software/software-installation-fig1.avif
+alt: ""
+caption: "Fig. 1 | FoundryUI header showing the API endpoint and green connection-status dot, session and workflow controls, Presets list, and Run button."
 ---
-
 ::
 
 ## Hosted options
@@ -51,15 +47,11 @@ We also adapted _RF3_ to the compute capability of a free-tier NVIDIA T4 GPU.
 
 ::content-components-lightbox-image
 ---
-
 src:
-
-- https://static.igem.wiki/teams/6133/wiki/drylab/software/software-installation-fig2.avif
-  alt: "A dark-themed Google Colab notebook displaying setup and execution code cells."
-  caption: "Fig. 2 | FoundryUI running in Google Colab."
-
+  - https://static.igem.wiki/teams/6133/wiki/drylab/software/software-installation-fig2.avif
+alt: "A dark-themed Google Colab notebook displaying setup and execution code cells."
+caption: "Fig. 2 | FoundryUI running in Google Colab."
 ---
-
 ::
 
 ## Verification

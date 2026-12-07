@@ -1,19 +1,20 @@
 <template>
     <Reference
-        :id="`ref-${id}`"
-        :destination="referenceLink(id)"
+        :id="citationAnchor(id, occurrence)"
+        :destination="referenceLink(id, occurrence)"
         :label="label || id"
-        @click="rememberCitation(id, $event)"
     />
 </template>
 
 <script setup lang="ts">
 import Reference from "./Reference.vue";
+import { citationAnchor } from "~/utils/content-references";
 
 defineProps<{
     id: string;
     label?: string;
+    occurrence?: number;
 }>();
 
-const { referenceLink, rememberCitation } = await useCategoryReferences();
+const { referenceLink } = await useCategoryReferences();
 </script>

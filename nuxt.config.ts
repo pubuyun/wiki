@@ -9,6 +9,18 @@ const isDevServer = process.env.NODE_ENV === "development";
 const contentGraphDirectory = fileURLToPath(
     new URL("./content/model", import.meta.url),
 );
+const dracoDecoderDirectory = fileURLToPath(
+    new URL(
+        ".",
+        import.meta.resolve("three/addons/libs/draco/gltf/draco_decoder.wasm"),
+    ),
+);
+const basisTranscoderDirectory = fileURLToPath(
+    new URL(
+        ".",
+        import.meta.resolve("three/addons/libs/basis/basis_transcoder.wasm"),
+    ),
+);
 
 export default defineNuxtConfig({
     features: {
@@ -147,6 +159,16 @@ export default defineNuxtConfig({
             ignore: [(route) => route.includes("?")],
         },
         publicAssets: [
+            {
+                dir: dracoDecoderDirectory,
+                baseURL: "/model-viewer/draco",
+                fallthrough: false,
+            },
+            {
+                dir: basisTranscoderDirectory,
+                baseURL: "/model-viewer/basis",
+                fallthrough: false,
+            },
             {
                 dir: contentGraphDirectory,
                 baseURL: "/content/model",

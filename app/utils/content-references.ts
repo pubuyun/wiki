@@ -10,7 +10,6 @@ export interface ReferencePage {
     path: string;
     hasReference: boolean;
     referenceIds: string[];
-    citationIds: string[];
 }
 
 function nodeText(node: ReferenceNode): string {
@@ -19,7 +18,8 @@ function nodeText(node: ReferenceNode): string {
 
 export function transformReferenceTree(body: ReferenceNode) {
     const referenceIds = new Set<string>();
-    const citationIds = new Set<string>();
+    const citationOccurrences: string[] = [];
+    const occurrenceById = new Map<string, number>();
     let hasReference = false;
     let inReference = false;
 
@@ -70,13 +70,19 @@ export function transformReferenceTree(body: ReferenceNode) {
     }
 
     for (const node of findNodes(body, "fn-ref")) {
-        if (node.props?.id != null) citationIds.add(String(node.props.id));
+        if (node.props?.id == null) continue;
+
+        const id = String(node.props.id);
+        const occurrence = (occurrenceById.get(id) ?? 0) + 1;
+        occurrenceById.set(id, occurrence);
+        node.props.occurrence = occurrence;
+        citationOccurrences.push(id);
     }
 
     return {
         hasReference,
         referenceIds: [...referenceIds],
-        citationIds: [...citationIds],
+        citationOccurrences,
     };
 }
 
@@ -96,9 +102,10 @@ export function referenceDestination(pages: ReferencePage[], id: string) {
         : `#fnref-${encodeURIComponent(id)}`;
 }
 
-export function citationDestination(pages: ReferencePage[], id: string) {
-    const page = pages.find((page) => page.citationIds.includes(id));
-    return page
-        ? `${page.path}#ref-${encodeURIComponent(id)}`
-        : `#ref-${encodeURIComponent(id)}`;
+export function citationAnchor(id: string, occurrence = 1) {
+    return occurrence === 1 ? `ref-${id}` : `citation-${occurrence}-${id}`;
+}
+
+export function citationLink(path: string, id: string, occurrence = 1) {
+    return `${path}#${encodeURIComponent(citationAnchor(id, occurrence))}`;
 }

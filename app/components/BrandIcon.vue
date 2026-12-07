@@ -40,19 +40,18 @@
 
 .brand-eye {
     position: absolute;
-    width: 1.4%;
-    height: 7%;
+    top: 55%;
+    width: 8%;
+    height: 16%;
     border-radius: 9999px;
     background: white;
 }
 
 .brand-eye-left {
-    left: 58%;
-    top: 39%;
+    left: 22%;
 }
 
 .brand-eye-right {
-    left: 69%;
-    top: 36%;
+    left: 38%;
 }
 </style>

@@ -2,6 +2,7 @@
 import { defineAsyncComponent } from "vue";
 import DocumentCaption from "./DocumentCaption.vue";
 import type { CaptionBody } from "~/utils/document-captions";
+import { getDocumentImageDimensions } from "~/utils/document-image-dimensions";
 
 const LightboxImageOverlay = defineAsyncComponent(
     () => import("./LightBox/LightboxImageOverlay.client.vue"),
@@ -18,6 +19,17 @@ const props = withDefaults(
         maxHeight?: number | string;
     }>(),
     { imageBackground: "#fff" },
+);
+
+const images = computed(() =>
+    props.src.map((src) => {
+        const dimensions = getDocumentImageDimensions(src);
+        return {
+            src,
+            width: props.width ?? dimensions?.[0],
+            height: props.height ?? dimensions?.[1],
+        };
+    }),
 );
 
 const visible = ref(false);
@@ -87,8 +99,8 @@ defineExpose({ open });
         </span>
         <slot v-else :open="open">
             <figure
-                v-for="(imageSrc, imageIndex) in src"
-                :key="`${imageSrc}-${imageIndex}`"
+                v-for="(image, imageIndex) in images"
+                :key="`${image.src}-${imageIndex}`"
                 class="document-figure max-w-full min-w-0"
                 :class="{
                     'mb-6':
@@ -98,14 +110,15 @@ defineExpose({ open });
                 <button
                     type="button"
                     class="block max-w-full cursor-zoom-in rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-outline"
+                    :class="{ 'w-full': !image.width }"
                     :aria-label="`Open image ${imageIndex + 1} of ${src.length}${imageAlt(imageIndex) ? `: ${imageAlt(imageIndex)}` : ''}`"
                     @click="open(imageIndex)"
                 >
                     <img
-                        :src="imageSrc"
+                        :src="image.src"
                         :alt="imageAlt(imageIndex)"
-                        :width="width"
-                        :height="height"
+                        :width="image.width"
+                        :height="image.height"
                         :style="{
                             backgroundColor: imageBackground,
                             maxHeight:
@@ -116,7 +129,11 @@ defineExpose({ open });
                                       ? `${maxHeight}px`
                                       : maxHeight,
                         }"
-                        class="h-auto max-w-full rounded-2xl"
+                        class="block h-auto max-w-full rounded-2xl object-contain"
+                        :class="{
+                            'w-full': !image.width,
+                            'aspect-square': !image.width || !image.height,
+                        }"
                         decoding="async"
                         loading="lazy"
                     />

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
-import panelImageDimensions from "~/data/panel-image-dimensions.json";
+import { computed } from "vue";
+import { getDocumentImageDimensions } from "~/utils/document-image-dimensions";
 import VideoPanel from "./VideoPanel.vue";
 
 const props = withDefaults(
@@ -29,18 +29,17 @@ const emit = defineEmits<{ open: [index: number] }>();
 const imageAlt = (index: number) =>
     Array.isArray(props.alt) ? (props.alt[index] ?? "") : (props.alt ?? "");
 
-const aspectRatios = ref<Record<string, number>>({});
-const dimensions: Record<string, number[]> = panelImageDimensions;
-const aspectRatio = (src: string) => {
-    const size = dimensions[src];
-    return size ? size[0] / size[1] : (aspectRatios.value[src] ?? 1);
-};
+const panels = computed(() =>
+    props.src.map((src, index) => {
+        const size = getDocumentImageDimensions(src);
+        return { src, index, size, ratio: size ? size[0] / size[1] : 1 };
+    }),
+);
 const sideColumns = computed(() => {
     const singleIndex = props.layout === "right" ? 2 : 0;
-    const singleRatio = aspectRatio(props.src[singleIndex]);
-    const stackedHeight = props.src.reduce(
-        (sum, src, index) =>
-            index === singleIndex ? sum : sum + 1 / aspectRatio(src),
+    const singleRatio = panels.value[singleIndex].ratio;
+    const stackedHeight = panels.value.reduce(
+        (sum, { index, ratio }) => (index === singleIndex ? sum : sum + 1 / ratio),
         0,
     );
     // Include the gap between stacked images when balancing column heights.
@@ -53,25 +52,17 @@ const rows = computed(() => {
     const columns = Number(props.columns);
     const gridColumns = Number.isInteger(columns) && columns > 0 ? columns : 2;
     const rowSize = props.layout === "stack" ? 1 : gridColumns;
-    const panels = props.src.map((src, index) => ({ src, index }));
-    if (props.layout === "top" && panels.length === 3) {
-        return [panels.slice(0, 1), panels.slice(1)];
+    const images = panels.value;
+    if (props.layout === "top" && images.length === 3) {
+        return [images.slice(0, 1), images.slice(1)];
     }
-    if (["left", "right"].includes(props.layout) && panels.length === 3)
-        return [panels];
+    if (["left", "right"].includes(props.layout) && images.length === 3)
+        return [images];
     return Array.from(
-        { length: Math.ceil(panels.length / rowSize) },
-        (_, row) => panels.slice(row * rowSize, (row + 1) * rowSize),
+        { length: Math.ceil(images.length / rowSize) },
+        (_, row) => images.slice(row * rowSize, (row + 1) * rowSize),
     );
 });
-
-function recordAspectRatio(src: string, image: HTMLImageElement | null) {
-    // Cached images can finish loading before hydration attaches the load handler.
-    // The template ref also reads their dimensions when they mount or update.
-    if (image?.naturalWidth && image.naturalHeight) {
-        aspectRatios.value[src] = image.naturalWidth / image.naturalHeight;
-    }
-}
 </script>
 
 <template>
@@ -93,14 +84,13 @@ function recordAspectRatio(src: string, image: HTMLImageElement | null) {
                             ? sideColumns
                             : row
                                   .map(
-                                      ({ src }) =>
-                                          `minmax(0, ${aspectRatio(src)}fr)`,
+                                      ({ ratio }) => `minmax(0, ${ratio}fr)`,
                                   )
                                   .join(' '),
                 }"
             >
                 <template
-                    v-for="{ src: imageSrc, index } in row"
+                    v-for="{ src: imageSrc, index, size, ratio } in row"
                     :key="`${imageSrc}-${index}`"
                 >
                     <VideoPanel
@@ -125,30 +115,17 @@ function recordAspectRatio(src: string, image: HTMLImageElement | null) {
                         @click="emit('open', index)"
                     >
                         <img
-                            :ref="
-                                (el) =>
-                                    recordAspectRatio(
-                                        imageSrc,
-                                        el as HTMLImageElement | null,
-                                    )
-                            "
                             :src="imageSrc"
                             :alt="imageAlt(index)"
-                            :width="dimensions[imageSrc]?.[0]"
-                            :height="dimensions[imageSrc]?.[1]"
+                            :width="size?.[0]"
+                            :height="size?.[1]"
                             :style="{
                                 backgroundColor: imageBackground,
-                                aspectRatio: `auto ${aspectRatio(imageSrc)}`,
+                                aspectRatio: ratio,
                             }"
-                            class="rounded-2xl"
+                            class="rounded-2xl object-contain"
                             loading="lazy"
                             decoding="async"
-                            @load="
-                                recordAspectRatio(
-                                    imageSrc,
-                                    $event.currentTarget as HTMLImageElement,
-                                )
-                            "
                         />
                         <span
                             v-if="autoLabels"

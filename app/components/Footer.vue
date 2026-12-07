@@ -159,7 +159,7 @@ const footerLinkClass =
         class="site-footer relative isolate mt-auto overflow-hidden bg-surface-elevated text-on-surface"
     >
         <div
-            class="relative h-24 bg-surface sm:h-32 lg:h-44"
+            class="footer-wave relative h-24 sm:h-32 lg:h-44"
             aria-hidden="true"
         >
             <div
@@ -345,6 +345,10 @@ const footerLinkClass =
 </template>
 
 <style scoped>
+.footer-wave {
+    background-color: var(--footer-wave-background, var(--surface));
+}
+
 .footer-team-name {
     text-shadow: 0.07em 0.07em 0 var(--primary);
 }

@@ -1,3 +1,16 @@
+:global(.default-layout:has(> #main-content > .awards-page)) {
+    --awards-page-bottom: #f5f8fc;
+    --footer-wave-background: var(--awards-page-bottom);
+}
+
+:global(.dark .default-layout:has(> #main-content > .awards-page)) {
+    --awards-page-bottom: #080f1a;
+}
+
+:global(.high-contrast .default-layout:has(> #main-content > .awards-page)) {
+    --awards-page-bottom: var(--surface);
+}
+
 .awards-page {
     --awards-ink: #172f48;
     --awards-muted: #425d77;
@@ -6,7 +19,6 @@
     --awards-focus: var(--awards-link);
     --page-halo: #fffdf7;
     --page-top: #dfebf5;
-    --page-bottom: #f5f8fc;
     --stage-top: #d4e4f1;
     --stage-bottom: #e8f0f8;
     --stage-halo: #ffffffb8;
@@ -38,8 +50,8 @@
     color: var(--awards-ink);
     background:
         radial-gradient(ellipse at 55% 11%, var(--page-halo), transparent 57%),
-        linear-gradient(180deg, var(--page-top), var(--page-bottom) 80%);
-    padding-block: clamp(7rem, 14vh, 10rem) clamp(4rem, 9vw, 8rem);
+        linear-gradient(180deg, var(--page-top), var(--awards-page-bottom) 80%);
+    padding-block: clamp(7rem, 14vh, 10rem) clamp(2.5rem, 6vw, 4.25rem);
 }
 
 :global(.dark .awards-page) {
@@ -49,7 +61,6 @@
     --awards-link: #b7d7ff;
     --page-halo: #103969;
     --page-top: #08182b;
-    --page-bottom: #080f1a;
     --stage-top: #0e2542;
     --stage-bottom: #081425;
     --stage-halo: #2d5b9170;
@@ -396,7 +407,7 @@
     display: grid;
     grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr);
     gap: clamp(0.75rem, 4vw, 3.5rem);
-    padding-block: var(--note-top-spacing) clamp(2.5rem, 6vw, 4.25rem);
+    padding-block-start: var(--note-top-spacing);
 }
 
 .team-note::before {
@@ -411,7 +422,7 @@
 }
 
 .note-title,
-.awards-references h2 {
+.note-footnotes h3 {
     color: var(--awards-muted);
     font-size: 0.78rem;
     font-weight: 600;
@@ -422,58 +433,74 @@
 
 .note-title {
     padding-top: 0.55rem;
-    font-size: 0.6875rem;
-    letter-spacing: 0.11em;
 }
 
-.note-body {
-    max-width: 70ch;
+.note-copy {
+    max-width: 66ch;
     font-family: var(--awards-serif);
     font-size: clamp(1.0625rem, 1.6vw, 1.3rem);
     line-height: 1.72;
 }
 
-.note-body :deep(.note-citation),
-.awards-references a {
-    color: var(--awards-link);
+.note-body > p:first-child {
+    font-size: 1.12em;
+    line-height: 1.6;
 }
 
-.note-body :deep(.note-citation:hover),
-.awards-references a:hover {
-    color: var(--awards-ink);
+.note-body > p + p {
+    margin-block-start: 1.1em;
 }
 
-.note-body :deep(.note-citation:focus-visible),
-.awards-references a:focus-visible,
-.awards-references li:focus-visible {
-    outline: 2px solid var(--awards-focus);
-    outline-offset: 3px;
-}
-
-.awards-references {
-    border-top: 1px solid var(--awards-line);
-    padding-top: 1.5rem;
-}
-
-.awards-references li {
-    width: fit-content;
-    list-style: none;
-    margin-top: 0.65rem;
+.note-body .note-credit {
+    margin-block-start: 1.75rem;
     color: var(--awards-muted);
-    font-size: 0.875rem;
-    scroll-margin-top: 6rem;
+    font-size: 0.9em;
 }
 
-.awards-references a {
-    margin-inline-start: 0.55rem;
+.note-body :deep(.note-citation),
+.note-footnotes a {
+    color: var(--awards-link);
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
 
-.awards-references .citation-return {
+.note-body :deep(.note-citation:hover),
+.note-footnotes a:hover {
+    color: var(--awards-ink);
+}
+
+.note-body :deep(.note-citation:focus-visible),
+.note-footnotes a:focus-visible,
+.note-footnotes li:focus-visible {
+    outline: 2px solid var(--awards-focus);
+    outline-offset: 3px;
+}
+
+.note-footnotes {
+    margin-block-start: 1.5rem;
+    border-top: 1px solid var(--awards-line);
+    padding-block-start: 0.85rem;
+    font-family: var(--font-main);
+}
+
+.note-footnotes ol {
+    list-style: decimal;
+    margin-block-start: 0.35rem;
+    padding-inline-start: 1.25rem;
+    color: var(--awards-muted);
+    font-size: 0.875rem;
+}
+
+.note-footnotes li {
+    width: fit-content;
+    scroll-margin-top: 1rem;
+}
+
+.note-footnotes .citation-return {
     display: inline-grid;
     min-width: 1.5rem;
     min-height: 1.5rem;
+    margin-inline-start: 0.35rem;
     place-items: center;
     text-decoration: none;
 }
@@ -669,7 +696,6 @@
     --awards-focus: var(--outline);
     --page-halo: transparent;
     --page-top: var(--surface);
-    --page-bottom: var(--surface);
     --stage-top: var(--surface-bright);
     --stage-bottom: var(--surface-bright);
     --stage-halo: transparent;
@@ -694,17 +720,9 @@
     box-shadow: none;
 }
 
-:global(.high-contrast .awards-page .note-citation) {
-    text-decoration: underline;
-}
-
 @media (forced-colors: active) {
     .medal-rim {
         border: 2px solid CanvasText;
-    }
-
-    .note-body :deep(.note-citation) {
-        text-decoration: underline;
     }
 }
 

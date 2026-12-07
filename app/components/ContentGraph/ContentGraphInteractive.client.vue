@@ -1206,11 +1206,16 @@ async function toggleFullscreen() {
     --content-graph-page-navigation-height: 3rem;
 
     scroll-padding-block-start: var(--content-graph-page-navigation-height);
-    scroll-snap-type: y proximity;
 }
 
-:global(.content-graph.content-graph--snap-active) {
-    scroll-snap-align: center;
+@media (any-pointer: fine), not all and (any-pointer: coarse) {
+    :global(html:has(.content-graph)) {
+        scroll-snap-type: y proximity;
+    }
+
+    :global(.content-graph.content-graph--snap-active) {
+        scroll-snap-align: center;
+    }
 }
 
 @media (width >= 40rem) {

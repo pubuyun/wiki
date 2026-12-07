@@ -414,7 +414,7 @@
         1425, 1104
     ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-from-feedback-to-future-fig7-1.avif": [
-        6240, 4160
+        4000, 2667
     ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-from-feedback-to-future-fig7-2.avif": [
         1372, 1000
@@ -443,7 +443,9 @@
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-index-fig5.avif": [
         1146, 1080
     ],
-    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/ihpcycle.avif": [962, 900],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/ihpcycle.avif": [
+        2000, 2000
+    ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-index-fig7.avif": [
         1714, 4096
     ],
@@ -616,7 +618,7 @@
         1394, 1079
     ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-stage-5-expanding-impact-fig4.avif": [
-        4032, 3024
+        4000, 3000
     ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-stage-5-expanding-impact-fig5-1.avif": [
         1284, 874
@@ -637,7 +639,7 @@
         2170, 725
     ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-stage-5-expanding-impact-fig7.avif": [
-        5712, 4284
+        4000, 3000
     ],
     "https://static.igem.wiki/teams/6133/wiki/hp/ihp/human-practices-stage-5-expanding-impact-fig8-1.avif": [
         1279, 1706
@@ -1124,5 +1126,821 @@
     ],
     "https://static.igem.wiki/teams/6133/wiki/wetlab/measurement/measurement-measurement-fig2a.avif": [
         2105, 1438
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/hardware/hardware-index-fig1.avif": [
+        1280, 960
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/hardware/hardware-index-fig2.avif": [
+        3840, 2160
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/hardware/hardware-index-fig3.avif": [
+        1736, 1867
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/hardware/hardware-index-fig4.avif": [
+        2048, 2048
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/hardware/pie-cn.avif": [
+        1609, 978
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/hardware/pie-en.avif": [
+        1086, 660
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-characterize-fig1.avif": [
+        1400, 650
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-characterize-fig2.avif": [
+        2800, 820
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-characterize-fig3.avif": [
+        4000, 929
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-characterize-fig4b.avif": [
+        4000, 3350
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-characterize-fig4c.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-design-fig1.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-design-fig2.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-discussion-fig1.avif": [
+        1446, 984
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-fig1.avif": [
+        1600, 850
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-md-simulation-fig1b.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-md-simulation-fig1c.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/cgtase-md-simulation-fig1d.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/optimization-cgtase-thermostability-fig1.avif": [
+        3200, 1798
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/optimization-cgtase-thermostability-fig2b.avif": [
+        4000, 3921
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/optimization-fig1.avif": [
+        1260, 708
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/optimization-fig2.avif": [
+        1600, 746
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/optimization-precursor-binder-affinity-fig1.avif": [
+        1600, 746
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig10.avif": [
+        2560, 2160
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig11.avif": [
+        3200, 1700
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig12.avif": [
+        4000, 929
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig13b.avif": [
+        4000, 3350
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig13c.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig14b.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig14c.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig14d.avif": [
+        2800, 1600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig15.avif": [
+        1446, 984
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig16.avif": [
+        3200, 1798
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig17b.avif": [
+        4000, 3921
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig18.avif": [
+        1700, 793
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig3.avif": [
+        1476, 1065
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig4b.avif": [
+        2400, 2400
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig5.avif": [
+        1134, 661
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig6b.avif": [
+        1280, 1005
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig7.avif": [
+        3200, 1493
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig8b.avif": [
+        2100, 2100
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig8c.avif": [
+        2100, 2100
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig8d.avif": [
+        2100, 2100
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig9b.avif": [
+        2600, 1800
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/overview-fig9c.avif": [
+        2600, 2200
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/precursor-binder-characterize-fig1.avif": [
+        1134, 661
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/precursor-binder-discussion-fig1b-u.avif": [
+        3450, 2940
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/precursor-binder-discussion-fig2.avif": [
+        2100, 1650
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/precursor-binder-discussion-fig3.avif": [
+        4000, 1821
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/precursor-binder-fig1.avif": [
+        1800, 1020
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-characterize-fig1b.avif": [
+        2100, 2100
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-characterize-fig1c.avif": [
+        2100, 2100
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-characterize-fig1d.avif": [
+        2100, 2100
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-characterize-fig2b.avif": [
+        2600, 1800
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-characterize-fig2c.avif": [
+        2600, 2200
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-discussion-fig1.avif": [
+        4000, 3371
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/model/transporter-binder-fig1.avif": [
+        1280, 574
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-folding-prediction-fig1.avif": [
+        2154, 1052
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig1.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig2.avif": [
+        774, 600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig3-b.avif": [
+        1803, 1362
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig4.avif": [
+        487, 536
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig5.avif": [
+        487, 665
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig6.avif": [
+        476, 572
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-ligand-binder-fig7.avif": [
+        1124, 599
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-protein-binder-fig1.avif": [
+        3719, 1586
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-protein-binder-fig2.avif": [
+        354, 294
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-protein-binder-fig3-b.avif": [
+        1824, 1442
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-protein-binder-fig4.avif": [
+        546, 611
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-protein-binder-fig5.avif": [
+        1720, 859
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/example-workflows-protein-binder-fig6.avif": [
+        557, 562
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/software-installation-fig1.avif": [
+        1208, 135
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/software-installation-fig2.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/software-overview-fig1.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/software-overview-fig2.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/software-usage-fig1.avif": [
+        698, 814
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/drylab/software/software-usage-fig2.avif": [
+        1208, 135
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/core-values.avif": [
+        3072, 3072
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/education-index-fig1-a.avif": [
+        1080, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/education-index-fig31.avif": [
+        3881, 5187
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/education-index-fig33.avif": [
+        1279, 1706
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/education-index-fig34.avif": [
+        422, 222
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/education-index-fig35.avif": [
+        1280, 552
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/education/education-index-fig36.avif": [
+        1920, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig1.avif": [
+        1600, 900
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig10.avif": [
+        1280, 765
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig11.avif": [
+        2100, 1081
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig12.avif": [
+        3023, 1552
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig13.avif": [
+        2000, 1414
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig14.avif": [
+        4000, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig15.avif": [
+        4000, 2829
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig16.avif": [
+        1920, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig2.avif": [
+        1280, 960
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig3.avif": [
+        2000, 1414
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig5.avif": [
+        2000, 1414
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig6.avif": [
+        3869, 2778
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig7.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig8.avif": [
+        1280, 740
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/entrepreneurship-index-fig9.avif": [
+        2420, 1312
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/entrepreneurship/matrix.avif": [
+        4000, 2600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/intervieweng.avif": [
+        1280, 777
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/pie1.avif": [
+        1280, 1173
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/pie2.avif": [
+        1280, 897
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/pie3.avif": [
+        1277, 1231
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/pie4.avif": [
+        1280, 925
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/ihp/stakeholder-interactions.avif": [
+        3500, 3300
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig1-u.avif": [
+        4000, 2600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig10-u.avif": [
+        3000, 2200
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig11-en-u.avif": [
+        1243, 1265
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig11-u.avif": [
+        1206, 1227
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig12-a-en-u.avif": [
+        950, 1656
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig12-a-u.avif": [
+        1258, 2278
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig12-b-en-u.avif": [
+        805, 1953
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig12-b-u.avif": [
+        1302, 3228
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig12-c-en-u.avif": [
+        1570, 1001
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig12-c-u.avif": [
+        1469, 936
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig13-u.avif": [
+        2734, 994
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig14-en-u.avif": [
+        1024, 1324
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig14-u.avif": [
+        1124, 1410
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-a-en-u.avif": [
+        783, 2009
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-a-u.avif": [
+        1247, 3205
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-b-en-u.avif": [
+        856, 1836
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-b-u.avif": [
+        1396, 2991
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-c-en-u.avif": [
+        867, 1815
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-c-u.avif": [
+        1379, 2887
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-d-en-u.avif": [
+        969, 1623
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig15-d-u.avif": [
+        1484, 2485
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig16-a-en-u.avif": [
+        968, 1624
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig16-a-u.avif": [
+        1635, 2744
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig16-b-en-u.avif": [
+        1098, 1433
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig16-b-u.avif": [
+        1635, 2134
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig17-u.avif": [
+        1412, 1348
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig18-en-u.avif": [
+        1587, 2245
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig18-u.avif": [
+        1587, 2245
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig19-en-u.avif": [
+        1254, 1254
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig19-u.avif": [
+        1280, 1280
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig2-u.avif": [
+        2201, 1202
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig20-u.avif": [
+        1440, 1079
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig21-u.avif": [
+        2048, 1423
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig22-u.avif": [
+        2360, 1640
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig23-u.avif": [
+        3000, 2200
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig24-a-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig24-b-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig24-c-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig25-a-u.avif": [
+        1080, 1505
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig25-b-u.avif": [
+        1079, 1482
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig25-c-u.avif": [
+        1080, 1608
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig25-d-u.avif": [
+        1080, 1589
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig26-u.avif": [
+        1320, 2216
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig27-u.avif": [
+        3000, 2200
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig28-a-u.avif": [
+        4000, 3317
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig28-b-u.avif": [
+        4000, 3226
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig29-u.avif": [
+        1280, 720
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig3-u.avif": [
+        2179, 1209
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig30-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig31-a-u.avif": [
+        3000, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig31-b-u.avif": [
+        1280, 853
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig31-c-u.avif": [
+        3000, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig31-d-u.avif": [
+        4000, 2667
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig32-u.avif": [
+        1706, 1279
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig33-a-u.avif": [
+        1280, 1707
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig33-b-u.avif": [
+        1280, 1707
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig33-c-u.avif": [
+        1279, 1706
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig33-d-u.avif": [
+        1279, 1726
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig33-e-u.avif": [
+        1280, 1707
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig33-f-u.avif": [
+        1279, 1706
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig34-a-en-u.avif": [
+        793, 1983
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig34-a-u.avif": [
+        748, 1870
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig34-b-en-u.avif": [
+        1141, 1378
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig34-b-u.avif": [
+        752, 908
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig34-c-en-u.avif": [
+        994, 1583
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig34-c-u.avif": [
+        1026, 1634
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig35-u.avif": [
+        2250, 1650
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig36-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig37-u.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig38-a-u.avif": [
+        3420, 2132
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig38-b-u.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig39-a-u.avif": [
+        1702, 1276
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig39-b-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig4-u.avif": [
+        3000, 2200
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig40-u.avif": [
+        2250, 1650
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig41-a-u.avif": [
+        1280, 853
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig41-b-u.avif": [
+        1280, 853
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig41-c-u.avif": [
+        1280, 853
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig41-d-u.avif": [
+        1280, 853
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig42-a-u.avif": [
+        3000, 2000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig42-b-u.avif": [
+        1125, 750
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig43-a-en-u.avif": [
+        1587, 2245
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig43-a-u.avif": [
+        1587, 2245
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig43-b-en-u.avif": [
+        1587, 2245
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig43-b-u.avif": [
+        1587, 2245
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig44-a-u.avif": [
+        1509, 1479
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig44-b-u.avif": [
+        467, 1013
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig44-c-u.avif": [
+        2539, 1479
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig45-u.avif": [
+        3840, 2160
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig5-a-u.avif": [
+        3000, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig5-b-u.avif": [
+        3000, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig5-c-u.avif": [
+        3000, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig6-a-u.avif": [
+        2994, 2409
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig6-b-u.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig7-en-u.avif": [
+        1635, 962
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig7-u.avif": [
+        1634, 962
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig8-a-u.avif": [
+        1320, 2344
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig8-b-u.avif": [
+        1320, 2350
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig8-c-u.avif": [
+        1320, 2350
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-fig9-u.avif": [
+        1920, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-overview-1-u.avif": [
+        3501, 2809
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-overview-2-u.avif": [
+        3501, 2809
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-overview-3-u.avif": [
+        3501, 2809
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-overview-4-u.avif": [
+        3501, 2809
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-overview-5-u.avif": [
+        3547, 2809
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/inclusivity/inclusivity-index-overview-6-u.avif": [
+        3501, 2809
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig1.avif": [
+        4000, 2250
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig2.avif": [
+        1304, 862
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig3.avif": [
+        1728, 1226
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig4.avif": [
+        1440, 1079
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig5.avif": [
+        2272, 1263
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig6.avif": [
+        2132, 1228
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig7-a.avif": [
+        1280, 583
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig7-b.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/hp/sustainability/sustainability-index-fig7-c.avif": [
+        3237, 2180
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig1.avif": [
+        2096, 1480
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig10.avif": [
+        3420, 2132
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig11a.avif": [
+        1080, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig11b.avif": [
+        1304, 1226
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig2a.avif": [
+        1954, 1072
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig2b.avif": [
+        1586, 876
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig3.avif": [
+        1400, 900
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig4.avif": [
+        1476, 1065
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig5.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig6a.avif": [
+        1509, 1479
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig6b.avif": [
+        467, 1013
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig6c.avif": [
+        2539, 1479
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig7a.avif": [
+        3827, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig7b.avif": [
+        1502, 1062
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig7c.avif": [
+        2913, 1667
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig7d.avif": [
+        2940, 1667
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig8.avif": [
+        3794, 1871
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/contribution/contribution-index-fig9.avif": [
+        4000, 2600
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig1.avif": [
+        1920, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig2.avif": [
+        2803, 4000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig3.avif": [
+        1280, 822
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig4.avif": [
+        2623, 910
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig5.avif": [
+        3754, 1578
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig6.avif": [
+        4000, 944
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig7.avif": [
+        1280, 960
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig8.avif": [
+        1800, 828
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/description/description-project-description-fig9.avif": [
+        2100, 938
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig1.avif": [
+        1080, 720
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig2-b.avif": [
+        1280, 960
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig2-c.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig3.avif": [
+        4000, 3000
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig4-b.avif": [
+        1920, 1080
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig5-b.avif": [
+        1092, 424
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig5-c.avif": [
+        2207, 1155
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/project/safety/safety-safety-fig5-d.avif": [
+        1552, 1282
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-cgtase-fig11a-updated.avif": [
+        1414, 703
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-cgtase-fig9a-updated.avif": [
+        1630, 761
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-precursor-binder-fig5a-1-updated.avif": [
+        1419, 897
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-precursor-binder-fig5a-2-updated.avif": [
+        1212, 902
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-precursor-binder-fig5a-3-updated.avif": [
+        1509, 903
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-precursor-binder-fig5a-4-updated2.avif": [
+        1744, 912
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-precursor-binder-fig5a-5-updated2.avif": [
+        1834, 899
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-precursor-binder-fig5a-6-updated2.avif": [
+        1060, 903
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-surrogate-construction-fig2-updated.avif": [
+        945, 804
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-surrogate-construction-fig3a-updated.avif": [
+        827, 844
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-terpenoid-ester-fig15-updated.avif": [
+        669, 746
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-terpenoid-ester-fig18-updated.avif": [
+        556, 772
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/engineering/engineering-transporter-binder-fig13a-updated.avif": [
+        1780, 596
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/measurement/measurement-measurement-fig1.avif": [
+        2096, 1480
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/measurement/measurement-measurement-fig2c.avif": [
+        1463, 1025
+    ],
+    "https://static.igem.wiki/teams/6133/wiki/wetlab/protocols/protocols-streaking-fig1.avif": [
+        794, 794
     ]
 }

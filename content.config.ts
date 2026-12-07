@@ -10,7 +10,7 @@ export default defineContentConfig({
                 order: z.number().default(999),
                 hasReference: z.boolean().default(false),
                 referenceIds: z.array(z.string()).default([]),
-                citationIds: z.array(z.string()).default([]),
+                citationOccurrences: z.array(z.string()).default([]),
             }),
         }),
         glossary: defineCollection({

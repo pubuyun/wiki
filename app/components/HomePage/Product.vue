@@ -7,8 +7,11 @@ import {
     HOME_CHAPTERS,
     homeChapterActivationLabel,
 } from "~/utils/home-chapters";
+import { loadModelViewer } from "~/utils/model-viewer.client";
 
 gsap.registerPlugin(ScrollTrigger);
+
+const appBaseURL = useRuntimeConfig().app.baseURL;
 
 const props = withDefaults(defineProps<{ embedded?: boolean }>(), {
     embedded: false,
@@ -260,7 +263,7 @@ function handleModelLoad() {
 onMounted(() => {
     // Build the pinned ScrollTrigger immediately. Awaiting this relatively
     // large import lets the visitor reach Product before the pin exists.
-    void import("@google/model-viewer").catch((error) => {
+    void loadModelViewer(appBaseURL).catch((error) => {
         console.error("Unable to initialise the product models", error);
     });
 

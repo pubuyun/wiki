@@ -132,7 +132,7 @@
                                 field-of-view="24deg"
                                 touch-action="pan-y"
                                 interaction-prompt="auto"
-                                environment-image="https://modelviewer.dev/shared-assets/environments/spruit_sunrise_1k_HDR.jpg"
+                                environment-image="neutral"
                                 tone-mapping="commerce"
                                 shadow-intensity="1.15"
                                 shadow-softness="0.45"
@@ -254,6 +254,7 @@
 import { Icon } from "@iconify/vue";
 import type { MarkdownDocument } from "~/types/markdown-document";
 import modelData from "~/data/inlcusivity/models.json";
+import { loadModelViewer } from "~/utils/model-viewer.client";
 import {
     SplitterGroup,
     SplitterPanel,
@@ -313,8 +314,7 @@ const tabs = [
     { value: "description-en" as const, label: ["Audio", "Description (EN)"] },
     { value: "description-cn" as const, label: ["Audio", "Description (CN)"] },
 ];
-const modelViewerMeshoptDecoderLocation =
-    "https://cdn.jsdelivr.net/npm/meshoptimizer@0.18.1/meshopt_decoder.js";
+const appBaseURL = useRuntimeConfig().app.baseURL;
 
 const models = buildModels();
 const firstModel = models[0];
@@ -396,18 +396,6 @@ function goBack() {
     } else {
         void navigateTo("/");
     }
-}
-
-function configureModelViewerDecoders() {
-    const modelViewerGlobal = self as typeof self & {
-        ModelViewerElement?: {
-            meshoptDecoderLocation?: string;
-        };
-    };
-
-    modelViewerGlobal.ModelViewerElement ??= {};
-    modelViewerGlobal.ModelViewerElement.meshoptDecoderLocation =
-        modelViewerMeshoptDecoderLocation;
 }
 
 function stopAutoRotation() {
@@ -519,12 +507,9 @@ watch(activeTab, (tab) => {
 
 onMounted(async () => {
     syncRouteState();
-    configureModelViewerDecoders();
 
     try {
-        const { ModelViewerElement } = await import("@google/model-viewer");
-        ModelViewerElement.meshoptDecoderLocation =
-            modelViewerMeshoptDecoderLocation;
+        await loadModelViewer(appBaseURL);
         isModelViewerReady.value = true;
     } catch (error) {
         modelLoadError.value =

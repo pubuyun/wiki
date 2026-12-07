@@ -21,9 +21,10 @@
                     :is="ImageComponent"
                     :src="refinedSrc"
                     :alt="props.alt"
-                    :width="props.width"
-                    :height="props.height"
-                    class="h-auto w-full rounded-lg object-cover"
+                    :width="width"
+                    :height="height"
+                    class="h-auto w-full rounded-lg object-contain"
+                    :class="{ 'aspect-square': !width || !height }"
                     decoding="async"
                     loading="lazy"
                 />
@@ -33,10 +34,11 @@
                 v-else
                 :src="refinedSrc"
                 alt=""
-                :width="props.width"
-                :height="props.height"
-                class="h-auto w-full rounded-lg bg-secondary object-cover"
+                :width="width"
+                :height="height"
+                class="h-auto w-full rounded-lg bg-secondary object-contain"
                 :class="{
+                    'aspect-square': !width || !height,
                     'my-8': !props.title,
                     'border border-outline shadow-sm': !props.noBorder,
                 }"
@@ -50,6 +52,7 @@
 <script setup lang="ts">
 import { withTrailingSlash, withLeadingSlash, joinURL } from "ufo";
 import { useRuntimeConfig, computed } from "#imports";
+import { getDocumentImageDimensions } from "~/utils/document-image-dimensions";
 
 import ImageComponent from "#build/mdc-image-component.mjs";
 import type { PropType } from "vue";
@@ -85,6 +88,10 @@ const props = defineProps({
         default: undefined,
     },
 });
+
+const dimensions = computed(() => getDocumentImageDimensions(props.src));
+const width = computed(() => props.width ?? dimensions.value?.[0]);
+const height = computed(() => props.height ?? dimensions.value?.[1]);
 
 const refinedSrc = computed(() => {
     if (props.src?.startsWith("/") && !props.src.startsWith("//")) {
