@@ -15,13 +15,6 @@ const dracoDecoderDirectory = fileURLToPath(
         import.meta.resolve("three/addons/libs/draco/gltf/draco_decoder.wasm"),
     ),
 );
-const basisTranscoderDirectory = fileURLToPath(
-    new URL(
-        ".",
-        import.meta.resolve("three/addons/libs/basis/basis_transcoder.wasm"),
-    ),
-);
-
 export default defineNuxtConfig({
     features: {
         inlineStyles: false,
@@ -165,17 +158,13 @@ export default defineNuxtConfig({
                 fallthrough: false,
             },
             {
-                dir: basisTranscoderDirectory,
-                baseURL: "/model-viewer/basis",
-                fallthrough: false,
-            },
-            {
                 dir: contentGraphDirectory,
                 baseURL: "/content/model",
                 fallthrough: false,
             },
         ],
-        ignore: ["**/*.md", "**/*.yml", "**/*.yaml"],
+        // Only the Draco decoders are used by the browser viewer.
+        ignore: ["**/*.md", "**/*.yml", "**/*.yaml", "**/draco_encoder.js"],
     },
 
     experimental: {
